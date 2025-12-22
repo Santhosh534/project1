@@ -1,0 +1,15 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height:100vh;
+    width:100%;
+    background-color:sandybrown;
+}
+.overlay{
+    height:60%;
+    width:3%;
+    background-color:brown;
+}

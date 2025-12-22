@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+h1{
+    text-align:center;
+    width:auto;
+    color:red;
+}
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* flex-direction:column; */
+    margin:auto;
+    margin-left:auto;
+    gap:150px;
+}
+
+.box1-space{
+    height:200px;
+    width:200px;
+    background-image: url("./mango.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    margin-left:100px;
+    border-top:50px;
+    background-color:sandal;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.box1-gate1{
+    height:200px;
+    width:100px;
+    background-image:url("./doors.jpeg");
+    background-size: cover;
+    background-repeat:no-repeat;
+    transform-origin: left;
+    /* display:flex; */
+    animation:open 5s linear 3;
+}
+@keyframes open{
+    0%{transform:rotatey(0deg);}
+    30%{transform:rotatey(-180deg);}
+    70%{transform:rotatey(-180deg);}
+    100%{transform:rotatey(0deg);}
+}
+.box2-gate2{
+    height:200px;
+    width:100px;
+    /* display:flex; */
+    background-image:url("./doors.jpeg");
+    background-size: cover;
+    background-repeat:no-repeat;
+    transform-origin: right;
+    animation:open1 5s linear 3;
+    background-size:100% 100%;
+}
+@keyframes open1{
+    0%{transform:rotatey(0deg);}
+    30%{transform:rotatey(180deg);}
+    70%{transform:rotatey(180deg);}
+    100%{transform:rotatey(0deg);}
+}
+.box2-space{
+    height:200px;
+    width:200px;
+    background-image: url("./jackfruit.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-size:100% 100%;
+    margin-left:100px;
+    border-top:50px;
+    background-color:sandal;
+    display:flex;
+}
+.box3-space{
+    height:200px;
+    width:200px;
+    background-image: url("./banana\ leaf");
+    background-repeat:no-repeat;
+    background-size:cover;
+    margin-left:100px;
+    border-top:50px;
+    background-color:sandal;
+    display:flex;
+}

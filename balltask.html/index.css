@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    height:100vh;
+    width:100vw;
+    background-color: grey;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#box{
+    height:500px;
+    width:500px;
+    position:relative;
+    /* background-color:blue; */
+    border:10px solid white;
+}
+.ball1{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    position:absolute;
+    background-color:red;
+    /* transition-duration: 10s;
+    transition-timing-function: ease-in;
+    transition-delay:2s;
+    transition-property:background-color; */
+    animation:ball 10s ease-in infinite;
+}
+@keyframes ball{
+    0%{top:0px;left:450px;}
+    20%{top:450px;top:0px;}
+    40%{top:450px;left:0px;}
+    60%{left:450px;top:45opx;}
+    80%{top:0px;left:0px;}
+    100%{top:450px;left:0px;}
+}
+/* .ball1:hover{
+    width:500px;
+    background-color: aqua;
+} */
+.ball2{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    position:absolute;
+    background-color:green;
+    animation:balls 10s ease-in infinite;
+}
+@keyframes balls{
+    0%{top:450px;left:0px;}
+    10%{left:450px;left:0px;}
+    20%{top:0px;left:450px;}
+    40%{left:0px;top:0px;}
+    60%{top:opx;left:450px;}
+    80%{left:opx;top:0px;}
+    100%{top:450px;left:0px;}
+}

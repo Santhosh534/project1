@@ -1,0 +1,31 @@
+.relative{
+ height:180px;
+ width:100px;
+ background-color:aqua;
+ /* float:right;    */
+ margin-bottom: 50px;
+ overflow-y: hidden;
+ overflow:auto;
+ /* overflow-y: hidden; */
+ /* overflow-x: hidden; */
+ white-space: none;
+ scrollbar-width: none;
+}
+.content2{
+height:180px;
+width:100px;
+background-color:yellowgreen;
+float:left;
+display:inline-block;
+margin-right:5px;
+ overflow-y: hidden;
+}
+.content3{
+height:200px;
+width:100px;
+background-color: greenyellow;
+border-radius:2pxblack;
+float:left;
+ overflow-x: auto;
+ scrollbar-width: none;
+}

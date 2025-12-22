@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.background{
+  width: 100%;
+  height: 100vh;
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: 70px 1fr 1fr 1fr 100px;
+  grid-template-rows: 80px 1fr 1fr;
+  gap: 20px;
+  width: 90%;
+  height: 90%;
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.box{
+  grid-row-start: 1;
+  grid-row-end: 4;
+  grid-column-start: 1;
+  grid-column-end: 2;
+  background-color: #1b2641;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 20px;
+  margin-left: -20px;
+  margin-bottom: -20px;
+  margin-top: -20px;
+  width: 80px;
+}
+
+.boxx{
+  width: 30px;
+  height: 30px;
+  background-color: #394b78;
+  border-radius: 6px;
+  margin-bottom: 40px;
+}
+
+.circle{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.circle i:first-child{
+  color: white;
+  font-size: 20px;
+}
+
+.circle i{
+    color: #c3c8e8;
+}
+
+.box1{
+  grid-row-start: 1;
+  grid-row-end: 2;
+  grid-column-start: 2;
+  grid-column-end: 3;
+  background-color: #c3c8e8;
+  border-radius: 10px;
+  width: 150px;
+  height: 10px;
+}
+
+.box2{
+  grid-row-start: 1;
+  grid-row-end: 2;
+  grid-column-start: 5;
+  grid-column-end: 6;
+  background-color: #c3c8e8;
+  border-radius: 10px;
+  width: 100px;
+  height: 10px;
+}
+
+.box3{
+  grid-row-start: 2;
+  grid-row-end: 3;
+  grid-column-start: 2;
+  grid-column-end: 3;
+}
+
+.box4{
+  grid-row-start: 2;
+  grid-row-end: 3;
+  grid-column-start: 3;
+  grid-column-end: 5;
+}
+
+.box5{
+  grid-row-start: 3;
+  grid-row-end: 4;
+  grid-column-start: 2;
+  grid-column-end: 3;
+}
+
+.box6{
+  grid-row-start: 3;
+  grid-row-end: 4;
+  grid-column-start: 3;
+  grid-column-end: 4;
+  width: 600px;
+}
+
+.box7{
+  grid-row-start: 3;
+  grid-row-end: 4;
+  grid-column-start: 4;
+  grid-column-end: 5;
+}
+
+.box3, .box4, .box5, .box6, .box7 {
+  background-color: #aab2d8;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  text-align: center;
+}

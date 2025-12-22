@@ -1,0 +1,21 @@
+.container{
+    width:700px;
+    border:30px solid #a56811dd;
+    margin-top:auto;
+    box-sizing:border-box;
+}
+.container2{
+    height:200px;
+    width:100%;
+    background-color:#f4d8a8;
+    display:flex;
+}
+.box{
+    height:100px;
+    width:100px;
+    background-color:#8b5a2b;
+}
+.box1{
+    display:flex;
+    align-self:flex-end;
+}

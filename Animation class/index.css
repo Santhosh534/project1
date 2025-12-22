@@ -1,0 +1,19 @@
+.container{
+    height:350px;
+    width:350px;
+    background-color:brown;
+
+.box{
+    height:200px;
+    width:200px;
+    background-color:blueviolet;
+    margin:0 auto;
+    /* transform:scalex(0.5); 
+    transform:scaley(1.5); */
+    transform:scale(0.5,1.5);
+    /* transform:skewx(40deg);
+    transform:skewy(35deg); */
+    transform:skew(40deg,35deg);
+    transform:translatex(50px);
+    transform:translatey(100px);
+}

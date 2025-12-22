@@ -1,0 +1,31 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.box{
+    background-color:var(--box-colour);
+    height:60px;
+    width:300px;
+}
+:root{
+    --box-colour:green;
+    --text-size:30px;
+    --padding:50x;
+}
+h1{
+color:var(--box-colour);
+font-size:var(--text-size);
+}
+button{
+    background-color:var(--box-colour);
+    padding:var(--padding);
+}
+.wid{
+    height:200px;
+    width:60%;
+    max-width:500px;
+    min-width:150px;
+    background-color:blue;
+    padding:40px;
+}

@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    height:100vh;
+    width:100vw;
+}
+h1{
+    height:60px;
+    width:100vw;
+    color:white;
+    font-size:25px;
+    background-color:blue;
+    text-align:center;
+}
+p{
+    height:20px;
+    width:100vw;
+    color:brown;
+    background-color:bisque;
+    font-size:32px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header{
+    height:100px;
+    width:100vw;
+    background-color:bisque;
+    display:flex;
+    /* gap:30px; */
+    justify-content:space-around;
+    text-align:center;
+    list-style-type:none;
+}
+header li{
+    margin-top:60px;
+    font-family:fantasy;
+    font-size:23px;
+}
+i{
+    margin-top:50px;
+    font-size:30px;
+}
+.newly{
+    height:550px;
+    width:100vw;
+    background-color:aqua;
+    display:flex;
+    justify-content:space-evenly;
+    /* align-items: center; */
+}
+h2{
+    height:60px;
+    width:100vw;
+    background-color:white;
+    color:55px solid black;
+    font-size:35px;
+   margin-top:0px;
+   margin-left:30px;
+}
+.fleetrack{
+    height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.dot4{
+    height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.chainlube{
+     height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.headbulb{
+     height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.box img{
+    width:100%;
+    height:60%;
+    object-fit:cover;
+}
+h3{
+    font-size:18px;
+    margin:10px o;
+    color:white;
+    /* text-align:center; */
+    /* background-color:blue; */
+}
+h4{
+    text-decoration:line-through;
+    background-color:blue;
+    color:white;
+}
+.newly1{
+    height:500px;
+    width:100vw;
+    background-color:rgb(130, 81, 17);
+    display:flex;
+    /* gap:30px; */
+    justify-content:space-around;
+}
+.sparkplug{
+     height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.classichorn{
+     height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.throttlecleaner{
+     height:450px;
+    width:250px;
+    background-color:blue;
+    border:3px solid blue;
+    border-radius:3px;
+}

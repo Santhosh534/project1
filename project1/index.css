@@ -1,0 +1,283 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height:100vh;
+    width:100vw;
+    /* background-color:black; */
+}
+p{
+    height:20px;
+    width:100vw;
+    color:brown;
+    background-color:bisque;
+    font-size:32px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+h1{
+    height:60px;
+    width:100vw;
+    color:white;
+    font-size:25px;
+    background-color:blue;
+    text-align:center;
+}
+header{
+    height:100px;
+    width:100vw;
+    background-color:bisque;
+    display:flex;
+    /* gap:30px; */
+    justify-content:space-around;
+    text-align:center;
+    list-style-type:none;
+    /* background:transparent; */
+}
+header li{
+    margin-top:60px;
+    font-family:fantasy;
+    font-size:23px;
+}
+header li a{
+    text-decoration: none;
+    color: black;
+}
+header p{
+    color:red;
+    font-size:40px;
+    text-align:center;
+    text-decoration:black;
+    margin-top:40px;
+}
+.trust{
+    color:rgb(40,50,80);
+}
+i{
+    margin-top:50px;
+    font-size:30px;
+}
+header img{
+    height:100px;
+    width:8vw;
+    margin-top:10px;
+}
+#user{
+    font-size:30px;
+}
+#cart{
+    font-size:30px;
+}
+header li:hover{
+    color:blueviolet;
+    text-decoration:underline;
+}
+.carousel{
+    height: 500px;
+    width:100vw;
+    /* background-color:aqua; */
+    display:flex;
+    
+}
+.carousel img{
+    height:450px;
+    width:450px;
+    /* margin-top:10px; */
+    /* background-color:white; */
+    background:transparent;
+}
+.facts{
+    height:60px;
+    width:100vw;
+    /* background-color:blanchedalmond; */
+    gap:330px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bolder;
+    font-family:Arial, Helvetica, sans-serif;
+    color:palevioletred;
+}
+.facts p{
+    color:red;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:23px;
+}
+.facts p:hover{
+    color:blue;
+    transform:translatey(-8px);
+}
+h2{
+    height:40px;
+    width:100vw;
+    color:black;
+    font-size:40px;
+    /* background-color:burlywood; */
+}
+.newly{
+    height:400px;
+    width:100vw;
+    display:flex;
+    /* background-color:aqua; */
+    justify-content:space-evenly;
+    align-items:center;
+}
+.suzuki{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:3px;
+    /* box-shadow:10px -10px 5px blue; */
+}
+.yamaha{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:10px;
+    /* box-shadow:10px -10px 5px blue; */
+}
+.bajaj{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:10px;
+    /* box-shadow:10px -10px 5px blue; */
+}
+.honda{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:10px;
+    /* box-shadow:10px -10px 5px blue; */
+}
+.suzuki:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.yamaha:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.bajaj:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.honda:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+} 
+.box img{
+    width:100%;
+    height:80%;
+    object-fit:cover;
+}
+.box h3{
+    font-size:30px;
+    margin:10px o;
+    color:white;
+    text-align:center;
+    background-color:blue;
+}
+.brand{
+     height:400px;
+    width:100vw;
+    display:flex;
+    /* background-color:aqua; */
+    justify-content:space-evenly;
+    align-items:center;
+}
+.tvs{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.ktm{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.re{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.hero{
+    height:300px;
+    width:200px;
+    background-color:white;
+    border:3px solid blue;
+    border-radius:3px;
+}
+.tvs:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.ktm:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.re:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+}
+.hero:hover{
+    transform:translatey(-10px);
+    box-shadow:10px -10px 5px blue;
+} 
+.square img{
+    width:100%;
+    height:80%;
+    object-fit:cover;
+}
+.square h4{
+    font-size:30px;
+    margin:10px o;
+    color:white;
+    text-align:center;
+    background-color:blue;
+}
+footer{
+    height:160px;
+    width:100vw;
+    background-color:darkblue;
+    text-align:center;
+}
+
+@media (max-width:600px){
+.container{
+    /* min-height:150vh; */
+    width:100%; 
+    /* display:flex; */
+    flex-direction:column;
+    /* flex-wrap:wrap; */
+    /* overflow:hidden; */
+}
+h2{
+    font-size:20px;
+}
+.carousel{
+    flex-wrap:wrap;
+}
+.carousel img{
+    width:90%;
+}
+h2{
+    flex-wrap:wrap;
+    width:90%;
+}
+.newly{
+    transform:translateY(1000px);
+}    
+}

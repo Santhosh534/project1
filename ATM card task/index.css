@@ -1,0 +1,94 @@
+*{
+    /* margin:0; */
+    padding:0;
+    border:border-box;
+    font-family: sans-serif;
+    text-shadow:5px 5px 12px black;
+}
+.container{
+    height:300px;
+    width:450px;
+    /* background-color:light blue; */
+    background-image:url("ATM\ card\ template.jpeg")
+    margin:30px auto;
+    perspective:800px;
+}
+.box{
+    height:100%;
+    width:100%;
+    position:relative;
+    transform-style:preserve-3d;
+    background-color:blue;
+    border-radius:10px;
+    margin:75px auto;
+    margin-left:150px;
+}
+img{
+    height:40px;
+    width:40px;
+}
+.card{
+    height: 100%;
+    width:100%;
+    position:absolute;
+}
+.front,.back{
+    height:100%;
+    width:100%;
+    background-image:url("ATM\ card template.jpeg");
+    background-size:100% 100%;
+    color:black;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    overflow:hidden;
+    /* position:absolute; */
+}
+.back{
+    backface-visibility: hidden;
+    transform:rotateY(180deg);
+}
+.logo{
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex:1;
+}
+.acno{
+    flex:1;
+    letter-spacing:10px;
+    padding-left:30px;
+}
+.valid{
+    display:flex;
+    justify-content:space-evenly;
+    flex:1;
+}
+.username{
+    width:100%;
+    display:flex;
+    flex:1;
+    justify-content:space-around;
+    align-items:center;
+}
+.rupay{
+    font-weight:bolder;
+}
+.bar{
+    width:100%;
+    background-color:black;
+    height:50px;
+    margin-top:30px;
+}
+.slogan{
+    text-align:center;
+    flex:1;
+}
+.box:hover{
+    transform:rotateY(180deg);
+    transition-duration:1s;
+}
+.front{
+    backface-visibility:hidden;
+}

@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height:400px;
+    width:100%;
+    background-color:yellow;
+    display:flex;
+    /* flex-direction:row-reverse; */
+    gap:40px;
+    justify-content:center;
+    align-items:center;
+    justify-content:space-evenly;
+}
+    
+.box{
+    height:100px;
+    width:150px;
+    background-color:purple;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* border-radius:50%; */
+    /* justify-content:space-evenly; */
+}
+.box1,.box5{
+    display:flex;
+    align-self:flex-start;
+}
+.box3{
+    display:flex;
+    align-self:flex-end;
+}
+/* .box2,.box4{
+    display:flex;;
+} */

@@ -1,0 +1,22 @@
+*{
+    /* margin:0; */
+    /* padding:0; */
+    cursor:grabbing;
+    box-sizing: border-box;  
+}
+h1{
+    /* background-color: aquamarine; */
+    /* display:flex; */
+}
+header nav{
+    /* display:inline-block; */
+    /* list-style-type: disc; */
+}
+.li{
+    /* display:inline-block; */
+}
+ul{
+    list-style-type: circle;
+    display: inline-block;
+    /* list-style-type: none; */
+}

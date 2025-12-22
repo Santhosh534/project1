@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height:300px;
+    width:300px;
+    background-color:paleturquoise;
+    /* background-image:url("task image.jpg"); */
+    background-size:contain;
+    background-repeat:no-repeat;
+    perspective: 500px;
+    margin:auto;
+}
+.child{
+    height:100px;
+    width:200px;
+    background-color:white;
+    /* margin-top:200px; */
+}
+img{
+    height:300px;
+    width:250px;
+}
+.child:hover{
+    transform:translateZ(100px);
+    transition:transform 5s;
+}

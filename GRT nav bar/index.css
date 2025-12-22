@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.logo>img{
+    height:10vh;
+    width:100px;
+    background-color:sandybrown;
+}
+.container{
+    height:100vh;
+    width:100vw;
+    background-color:pink;
+    overflow: hidden;
+    /* display:flex; */
+}
+.GRT{
+    height:15px;
+    width:18px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+    color:blue;
+}
+h1{
+    margin-bottom:-27px;
+    color:white;
+    font-size:22px;
+    background-color:red;
+    width:40vw;
+    padding-left:15px;
+}
+.search{
+    height:30px;
+    width:60vw;
+    background-color:white;
+    border:4px solid pink;
+    padding:5px;
+    padding-left:100px;
+    margin-left:40vw;
+}
+h3{
+    text-align:center;
+    font-size:32px;
+    color:rgba(13,12,11);
+}
+.nav{
+    height:80px;
+    width:100vw;
+    /* margin-top:30px; */
+    margin-left:1opx;
+    background-color:palevioletred;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+.first{
+    height:32vh;
+    width:100vw;
+    /* background-color: grey; */
+    display:flex;
+    justify-content:space-evenly;
+    /* align-items:center; */
+}
+.ear,.brace,.neck,.nose,.ankle{
+    height:200px;
+    width:200px;
+    text-align: center;
+}
+img{
+    height:200px;
+    width:200px;
+    padding:0px;
+    margin-top:5px;
+}
+.fresh{
+    height:34vh;
+    width:100vw;
+    background-color:aquamarine;
+    /* position:relative; */
+    /* overflow:hidden; */
+    margin-top:0px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    align-items: center;
+}
+.item{
+    /* height:200px; */
+    width:200px;
+    position:relative;
+}
+.item img{
+    width:100%;
+    display:block;
+}
+.hoverimg{
+    position:absolute;
+    top:0;
+    left:0;
+    display:none;
+}
+p{
+    text-align: center;
+}
+.item:hover .hoverimg{
+    display:block;
+}
+.item:hover .main{
+    opacity:0;
+}
+/* .image1:hover + .hidden1{
+    display:block;
+ } */
